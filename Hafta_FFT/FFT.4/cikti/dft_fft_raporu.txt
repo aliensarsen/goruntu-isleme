@@ -1,0 +1,7 @@
+FFT.4 — DFT ve Sıfırdan Cooley-Tukey Radix-2 FFT Raporu
+N=512, fs=512.0 Hz | dft_1d=8.19 ms, fft_1d=0.33 ms
+max|dft - fft| = 2.97e-11
+max|fft - np.fft.fft| = 1.40e-13
+max|ifft(fft(x)) - x| = 3.33e-16
+Temiz tepe: 5 Hz (A=1.0000)
+Gürültülü tepe: 5 Hz (A=1.0004), taban ort=0.0229, maks=0.0574

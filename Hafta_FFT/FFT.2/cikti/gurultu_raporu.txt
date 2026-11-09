@@ -1,0 +1,5 @@
+FFT.2 — Genlik ve Orana Göre Gürültü Ekleme Raporu
+Gauss oran=0.1 (sigma=0.20): SNR=17.24 dB
+Gauss oran=0.3 (sigma=0.60): SNR=7.57 dB
+Gauss oran=0.6 (sigma=1.20): SNR=1.26 dB
+Impulse oran=0.3: SNR=0.33 dB

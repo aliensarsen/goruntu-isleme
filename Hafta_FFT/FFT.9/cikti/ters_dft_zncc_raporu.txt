@@ -1,0 +1,12 @@
+FFT.9 — Ters 2B DFT ve Benzerlik Metrikleri (ZNCC, PSNR, MSE, MAE) Raporu
+==============================================================================
+Tam Ters DFT (%100)  | ZNCC=1.00000000 | PSNR=Inf        | MSE=3.7744e-28 | MAE=1.1868e-14
+Üst %20 Harmonik     | ZNCC=0.99582002 | PSNR=31.65 dB   | MSE=4.4510e+01 | MAE=4.6896e+00
+Üst %5 Harmonik      | ZNCC=0.98506469 | PSNR=26.14 dB   | MSE=1.5818e+02 | MAE=8.4599e+00
+Üst %1 Harmonik      | ZNCC=0.96154025 | PSNR=22.08 dB   | MSE=4.0251e+02 | MAE=1.2989e+01
+
+METRİK YORUMU:
+- ZNCC: [-1, +1] aralığında yapısal korelasyon ölçer; doğrusal parlaklık/kontrast
+  kaymasından etkilenmez (+1.000000 = birebir yapısal özdeşlik).
+- PSNR / MSE: Piksel düzeyinde mutlak kare hatayı ölçer; yüksek PSNR daha az bozulma demektir.
+- Yalnızca en güçlü %5 harmonik ile bile ZNCC > 0.98 yapısal benzerlik korunur.

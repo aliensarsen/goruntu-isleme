@@ -1,0 +1,3 @@
+FFT.6 — Eşik Altı Harmonikleri Silen Frekans Filtresi Raporu
+Eşik: 2.00, Kalan harmonik: 4/512
+Ham SNR: 4.87 dB (MSE=27.5382) -> Filtreli SNR: 28.83 dB (MSE=0.1107)

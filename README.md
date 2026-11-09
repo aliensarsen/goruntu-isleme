@@ -84,6 +84,16 @@
 
 ---
 
+## 📂 Hafta FFT: 1B ve 2B Fourier Dönüşümü (DFT / Cooley-Tukey FFT) ve Frekans Filtreleri
+
+| Ödev Kodu | Konu | Çıktılar / Rapor | Bağlantı |
+| :---: | :--- | :--- | :---: |
+| **FFT.1–3** | **1B Sinüs Vektörü, Genlik/Oran Gürültüsü, Gauss ve Medyan Filtre**<br>• Faz/genlik/periyot sinüs üretimi, Gauss & impuls gürültü ve 1B filtreleme (Medyan +26.7 dB) | `sinus_vektor_paneli.png`<br>`gauss_medyan_karsilastirma.png` | [📂 İncele](Hafta_FFT/) |
+| **FFT.4–6** | **1B DFT, Sıfırdan Cooley-Tukey Radix-2 FFT ve Frekans Filtresi**<br>• `fft_1d` ($24.7\times$ hızlı, `np.fft` farkı $1.4\times 10^{-13}$), 50 Hz+30 Hz analizi, eşik altı silme (+23.96 dB) | `harmonik_vektor_paneli.png`<br>`frekans_filtresi_paneli.png` | [📂 İncele](Hafta_FFT/FFT.4/) |
+| **FFT.7–10** | **2B DFT/FFT, Gürültü Spektrumu, Ters DFT/ZNCC ve 2B Filtreler**<br>• Ayrılabilir 2B FFT, Gauss/Tuz-Biber spektrumu, ZNCC=1.000000 geri dönüş, LPF/HPF/BPF/BRF | `2b_dft_harmonik_paneli.png`<br>`frekans_filtreleri_paneli.png` | [📂 İncele](Hafta_FFT/FFT.10/) |
+
+---
+
 ## 📂 Hafta 7: Renk Uzayları, Görüntü Formatları ve Dönüşüm Analizi
 
 | Ödev Kodu | Konu | Çıktılar / Rapor | Bağlantı |

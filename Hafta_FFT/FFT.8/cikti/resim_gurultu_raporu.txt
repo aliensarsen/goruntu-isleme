@@ -1,0 +1,7 @@
+FFT.8 — Görüntü Gürültüleri ve 2B Harmonik Matris Raporu
+Yüksek Frekans (R > 32) Enerji Oranı:
+  Temiz     : %4.51
+  Gauss     : %13.47
+  Tuz-Biber : %24.05
+Yorum: Her iki gürültü türü de uzamsal alanda piksel-piksel ani değişimler yarattığı için
+frekans uzayında dış bölgedeki (yüksek frekans) enerji tabanını belirgin biçimde yükseltir.

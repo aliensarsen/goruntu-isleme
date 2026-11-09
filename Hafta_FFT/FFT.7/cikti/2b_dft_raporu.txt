@@ -1,0 +1,3 @@
+FFT.7 — 2 Boyutlu DFT / Harmonik Matris Raporu
+Boyut: 256x256, Süre: 73.01 ms, max|fft_2d - np.fft.fft2| = 1.04e-09
+DC bileşeni |F(0,0)| = 8466205.00

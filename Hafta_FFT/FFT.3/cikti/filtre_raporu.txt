@@ -1,0 +1,3 @@
+FFT.3 — Gauss ve Medyan 1B Filtre Karşılaştırma Raporu
+Gauss Gürültü | Ham=6.36 dB | Gauss=15.50 dB | Medyan=14.83 dB
+İmpuls Gürültü | Ham=0.33 dB | Gauss=9.63 dB | Medyan=27.01 dB

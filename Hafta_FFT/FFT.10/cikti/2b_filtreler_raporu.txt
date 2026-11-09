@@ -1,0 +1,3 @@
+FFT.10 — 2B Frekans Düzlemi Filtreleri Raporu
+LPF (D0=28): PSNR=25.51 dB
+BRF Periyodik Gürültü Temizleme: 21.78 dB -> 30.13 dB (+8.36 dB)
