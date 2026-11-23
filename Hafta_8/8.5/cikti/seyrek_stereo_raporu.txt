@@ -1,0 +1,37 @@
+================================================================================
+HAFTA 8 - ÖDEV 8.5 (EV ÖDEVİ): SEYREK (SPARSE) VE YOĞUN (DENSE) STEREO RAPORU
+================================================================================
+
+1. SEYREK (SPARSE) STEREO MANTIĞI:
+Stereo görmede en büyük zorluk dokusuz (homojen) düz alanlardır (beyaz duvar, tek renk masa).
+Bu alanlarda gradyan sıfır olduğu için blok eşleştirme belirsizliğe düşer (aperture problem).
+Seyrek Stereo yaklaşımında:
+1) Önce sol referans görüntüde yüksek gradyanlı nesne kenarları (Canny) çıkarılır.
+2) Yalnızca bu kenar pikselleri (8780 adet) üzerinde yatay arama yapılır.
+3) Sahnenin %92.1'ini oluşturan dokusuz pikseller tamamen elenir.
+
+2. HIZ AÇISINDAN KIYASLAMA:
+- Toplam Sahne Pikseli: 110592
+- Seyrek Kenar Pikseli: 8780 (%7.94)
+- Seyrek Stereo Çalışma Süresi: 636.32 ms
+- Yoğun Stereo Noktasal Süresi: 6520.72 ms
+- Hızlanma Kazancı: Seyrek yöntem tam 10.25x KAT DAHA HIZLIDIR!
+  Bu devasa hız artışı, gerçek zamanlı Görsel Odometri (Visual Odometry),
+  Stereo SLAM ve İHA/Drone navigasyonunda batarya ve CPU tasarrufu için hayati önem taşır.
+
+3. DOĞRULUK VE GÜVENİLİRLİK AÇISINDAN KIYASLAMA:
+A) Kenar Bölgelerinde Doğruluk:
+   - Kenar pikselleri yüksek kontrast ve belirgin yapısal doku içerdiğinden eşleşme tektir.
+   - Kenar bölgelerinde yoğun yöntem ile seyrek yöntem arasındaki fark: 1.11 piksel.
+   - 1 piksel toleransla eşleşme uyumu: %86.78.
+
+B) Dokusuz Bölgelerde Yanılma (Aperture / Flat Region Problem):
+   - Yoğun stereo, dokusuz bölgelerde bile her piksele zorla bir derinlik atamaya çalışır;
+     bu da arka plan duvarlarında sahte tepecikler ve yüksek oranda yanlış disparite üretir.
+   - Seyrek stereo ise belirsiz alanları boş bırakarak YANLIŞ BİLGİ ÜRETMEZ.
+     Yalnızca %100 emin olunan nesne sınırlarında derinlik sağlar.
+
+4. SONUÇ VE KULLANIM ALANLARI:
+- Seyrek Stereo: Robotik SLAM, hızlı engel tespiti, drone iniş-kalkış, 3B kenar çizgisi rekonstrüksiyonu.
+- Yoğun Stereo: 3B yoğun yüzey modelleme, fotogrametri, derinlik tabanlı segmentasyon (Bokeh efekti).
+================================================================================

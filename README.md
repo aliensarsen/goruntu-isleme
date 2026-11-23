@@ -98,13 +98,28 @@
 
 ---
 
+## 📂 Hafta 8: Stereo Görüme, Blok Eşleştirme ve Fark Haritaları (Disparity Maps)
+
+| Ödev Kodu | Konu | Çıktılar / Rapor | Bağlantı |
+| :---: | :--- | :--- | :---: |
+| **8.1** | **OpenCV StereoBM ve StereoSGBM Fark Haritası Analizi**<br>• `StereoBM` ve `StereoSGBM` ile Tsukuba disparite haritası<br>• Renklerin fiziksel anlamı ve gerçek derinlik ölçümü ($Z = f \cdot B / d$) analizi | `disparite_stereobm_renkli.png`<br>`disparite_stereosgbm_renkli.png`<br>`karsilastirma_stereobm_sgbm_paneli.png` | [📂 İncele](Hafta_8/8.1/) |
+| **8.2** | **Sıfırdan Blok Eşleştirme (Custom Block Matching)**<br>• Hazır kütüphane fonksiyonu olmadan 3B Cost Volume ve kutu filtresi ile blok eşleştirme<br>• Parabolik alt-piksel kestirimi ve OpenCV StereoBM sayısal doğrulaması | `kendi_blok_eslestirme_renkli.png`<br>`karsilastirma_kendi_vs_opencv.png`<br>`blok_eslestirme_raporu.txt` | [📂 İncele](Hafta_8/8.2/) |
+| **8.3** | **Blok Benzerlik Metrikleri (SAD, SSD, ZNCC) ve C++ Fonksiyon Göstericileri**<br>• SAD, SSD ve ZNCC metriklerinin Python ve C++17 ile gerçeklenmesi<br>• Hız, ışık dayanımı ve aykırı değer tablosu; C++ `SimilarityMetricFunc` Dispatch Table | `sad_ssd_zncc_karsilastirma.png`<br>`metrikler_karsilastirma_raporu.txt`<br>`cpp_disparite_*.pgm` | [📂 İncele](Hafta_8/8.3/) |
+| **8.4** | **Sıfırdan SGBM (Semi-Global Matching) ve Düzgünlük (Smoothness) Analizi**<br>• 4 yönlü 1B dinamik programlama yolları boyunca maliyet toplama<br>• Smoothness parametrelerinin ($P_1, P_2$) tuz-biber gürültüsü ve yüzey sürekliliğindeki rolü | `sgbm_duzgunluk_karsilastirma.png`<br>`sgbm_optimal_renkli.png`<br>`sgbm_analiz_raporu.txt` | [📂 İncele](Hafta_8/8.4/) |
+| **8.5** | **Ev Ödevi: Seyrek (Sparse) Stereo ve Yoğun (Dense) Stereo Kıyaslaması**<br>• Canny ile kenar bölgelerinin tespiti (%7.94 piksel kapsamı)<br>• Yalnızca kenarlar üzerinde seyrek stereo fark haritası ve yoğun stereo ile hız/doğruluk kıyası | `seyrek_disparite_renkli.png`<br>`sol_kenar_maskesi.png`<br>`seyrek_vs_yogun_paneli.png` | [📂 İncele](Hafta_8/8.5/) |
+
+---
+
 ## 🛠️ Genel Gereksinimler ve Çalıştırma
 ```bash
 pip install opencv-python numpy matplotlib
 ```
 Herhangi bir ödevi çalıştırmak için ilgili klasöre gidip `main.py` dosyasını çalıştırmanız yeterlidir:
 ```bash
-cd Hafta_7/7.6 && python3 main.py
-cd Hafta_7/7.7 && python3 main.py
+cd Hafta_8/8.1 && python3 main.py
+cd Hafta_8/8.2 && python3 main.py
+cd Hafta_8/8.3 && python3 main.py
+cd Hafta_8/8.4 && python3 main.py
+cd Hafta_8/8.5 && python3 main.py
 ```
 *(Tüm betikler resim parametresi verilmediğinde sentetik renkli bir görsel üretip otomatik olarak testleri tamamlar).*

@@ -1,5 +1,6 @@
 # Build artifacts
 color_convert
+main_cpp
 *.o
 *.dylib
 .DS_Store

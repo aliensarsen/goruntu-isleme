@@ -1,0 +1,36 @@
+================================================================================
+HAFTA 8 - ÖDEV 8.3: BLOK BENZERLİK METRİKLERİ (SAD, SSD, ZNCC) KARŞILAŞTIRMA RAPORU
+================================================================================
+
+1. SÜRE VE PERFORMANS ÖLÇÜMLERİ:
+- Görüntü Boyutu: 384 x 288 piksel | Blok Boyutu: 9 x 9
+- SAD Çalışma Süresi:  24.24 ms
+- SSD Çalışma Süresi:  14.77 ms
+- ZNCC Çalışma Süresi: 31.18 ms
+
+2. AVANTAJ VE DEZAVANTAJ TABLOSU:
+--------------------------------------------------------------------------------
+| Metrik | Formül | Hız | Işık Değişimi Dayanımı | Aykırı Değer (Outlier) Hassasiyeti |
+--------------------------------------------------------------------------------
+| SAD   | sum |I_L - I_R|       | Çok Yüksek | Zayıf (Farktan etkilenir) | Doğrusal (Düşük hassasiyet)       |
+| SSD   | sum (I_L - I_R)^2     | Yüksek     | Zayıf (Fark karesel artar)| Karesel (Çok yüksek hassasiyet)   |
+| ZNCC  | sum(IL-mu)*(IR-mu)/den| Orta       | Mükemmel (Doğrusal bağımsız| Normalize olduğu için dengeli     |
+--------------------------------------------------------------------------------
+
+3. DETAYLI METRİK DEĞERLENDİRMESİ:
+
+A) SAD (Sum of Absolute Differences):
+   - Avantajlar: Yalnızca çıkarma ve toplama işlemleri içerir. Donanım (FPGA/GPU/SIMD) üzerinde
+     en hızlı çalışan ve en az enerji tüketen metriktir. Aykırı değerlere karşı SSD'ye göre daha toleranslıdır.
+   - Dezavantajlar: İki kamera arasında parlaklık veya pozlama (exposure) farkı varsa hızla yanılır.
+
+B) SSD (Sum of Squared Differences):
+   - Avantajlar: Gaussian gürültü modeli altında teorik olarak optimal maksimum olabilirlik kestiricisine uyar.
+     Ufak piksel farklılıklarını cezalandırarak keskin minimumlar üretir.
+   - Dezavantajlar: Karesel büyüme nedeniyle oklüzyon, speküler yansıma ve aykırı değerlere (outlier) aşırı duyarlıdır.
+
+C) ZNCC (Zero-mean Normalized Cross-Correlation):
+   - Avantajlar: Sıfır ortalamalı normalizasyon sayesinde iki kamera arasındaki doğrusal kazanç ve parlaklık
+     farklarına karşı (I_R = a * I_L + b) TAMAMEN BAĞIŞIKTIR (Invariant). Dış mekan otonom sürüşte çok başarılıdır.
+   - Dezavantajlar: Karekök, çarpım ve varyans bölme işlemleri nedeniyle hesaplama yükü SAD'ye kıyasla daha fazladır.
+================================================================================

@@ -1,0 +1,48 @@
+================================================================================
+HAFTA 8 - ÖDEV 8.1: OPENCV STEREOBM VE STEREOSGBM ANALİZ RAPORU
+================================================================================
+
+1. DENEYSEL BAŞARIM VE SÜRE ÖLÇÜMLERİ:
+- Görüntü Çözünürlüğü: 384 x 288 piksel (Toplam: 110592 piksel)
+- StereoBM Çalışma Süresi: 2.32 ms
+- StereoBM Geçerli Piksel Oranı: %71.20
+- StereoSGBM Çalışma Süresi: 3.77 ms
+- StereoSGBM Geçerli Piksel Oranı: %87.84
+
+2. HOCANIN SORULARININ CEVAPLARI VE KURAMSAL DERİNLİK ANALİZİ:
+
+Soru 1: Bu haritadaki renklerin anlamı nedir?
+Cevap:
+Disparite (fark) haritasındaki piksel değeri, sol ve sağ kameralardaki eşleşen noktalar
+arasındaki yatay piksel ötelemesini (d = x_sol - x_sag) temsil eder.
+JET renk haritasında:
+- KIRMIZI / SARI (Sıcak Renkler): Yüksek disparite değerleridir (20-32 piksel).
+  Ön plandaki kameraya ÇOK YAKIN nesneleri (masa lambası, heykelcik/büst) gösterir.
+- MAVİ / LACİVERT (Soğuk Renkler): Düşük disparite değerleridir (0-10 piksel).
+  Kameradan ÇOK UZAKTAKİ arka plan nesnelerini (kitaplık, arka duvar) gösterir.
+- SİYAH BÖLGELER: Eşleştirme yapılamayan (d <= 0 veya sol sınırda sağda karşılığı
+  olmayan oklüzyon/kapanma) geçersiz alanları ifade eder.
+
+Soru 2: Sizce bu harita gerçek bir derinlik ölçümü sağlıyor mu?
+Cevap:
+HAYIR, disparite haritası tek başına metrik/fiziksel bir derinlik ölçümü (metre/mm) SAĞLAMAZ.
+Yalnızca 'göreli derinlik' (relative depth ordering - hangisi önde hangisi arkada) sunar.
+Gerçek (fiziksel) derinliğin (Z metre) elde edilebilmesi için şu iki temel kalibrasyon
+parametresine kesinlikle ihtiyaç vardır:
+   Z = (f * B) / d
+Burada:
+- f: Kameraların odak uzaklığı (focal length, piksel cinsinden fx).
+- B: İki kamera arasındaki fiziksel taban mesafesi (baseline, metre/mm cinsinden).
+- d: Hesaplanan disparite değeri (piksel cinsinden).
+Bu kalibrasyon sabitleri (f ve B) bilinmeden piksel ötelemesi (d), metre cinsinden
+fiziksel bir uzaklığa dönüştürülemez. Ayrıca derinlik ile disparite ters orantılı
+olduğundan derinlik çözünürlüğü uzaklaştıkça karesel olarak düşer (dZ ~= (Z^2 / (f*B)) * dd).
+
+3. STEREOBM VE STEREOSGBM KARŞILAŞTIRMASI:
+- StereoBM: Çok hızlıdır (yerel pencere blok eşleme). Ancak dokusuz düz alanlarda
+  (örneğin tek renkli masa, duvar) blok benzerlikleri ayırt edilemediğinden yoğun
+  boşluklar ve 'bloklaşma' (blocky artifacts) hataları üretir.
+- StereoSGBM: Yarı-küresel (Semi-Global) dinamik programlama ve P1/P2 düzgünlük
+  (smoothness) cezaları kullandığı için nesne sınırlarını jilet gibi korurken dokusuz
+  yüzeyleri pürüzsüz doldurur; çok daha kaliteli ve tutarlı bir harita üretir.
+================================================================================

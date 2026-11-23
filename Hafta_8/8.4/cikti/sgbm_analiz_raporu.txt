@@ -1,0 +1,38 @@
+================================================================================
+HAFTA 8 - ÖDEV 8.4: SIFIRDAN SGBM VE DÜZGÜNLÜK (SMOOTHNESS) ANALİZ RAPORU
+================================================================================
+
+1. HOCANIN SORUSUNUN CEVABI:
+Soru: Smoothness (yumuşak geçiş) parametresi ne işe yarar?
+
+Cevap:
+Stereo blok eşleştirmede yalnızca yerel piksel benzerliğine bakıldığında dokusuz düz alanlarda
+(tek renkli masa, duvar, gölge) eşleşme ayırt edilemez ve haritada yoğun 'tuz-biber gürültüsü'
+(salt-and-pepper noise) oluşur. Gerçek fiziksel dünyada ise nesneler uzayda süreklidir
+(komşu pikseller neredeyse her zaman benzer derinliğe sahiptir).
+
+SGBM (Semi-Global Block Matching) algoritmasındaki Smoothness parametreleri (P1 ve P2),
+bu uzamsal sürekliliği (spatial coherence) matematiksel bir ceza fonksiyonu olarak modele dahil eder:
+
+1) P1 PARAMETRESİ (Küçük Değişim Cezası):
+   - Komşu pikseller arasındaki disparite farkı tam 1 piksel olduğunda (|d_p - d_{p-1}| = 1) uygulanır.
+   - Eğimli (slanted) ve kavisli (curved) yüzeylerde (örneğin küre, silindir, heykelciğin yüz hatları)
+     derinliğin yumuşak bir rampa şeklinde değişmesine izin verir.
+
+2) P2 PARAMETRESİ (Büyük Değişim Cezası - P2 > P1):
+   - Komşu pikseller arasındaki disparite farkı 1'den büyük olduğunda (|d_p - d_{p-1}| > 1) uygulanır.
+   - Bir nesnenin kenarından arka plana geçerken meydana gelen ani derinlik sıçramalarını
+     (depth discontinuities) kontrol eder. Yanlış ve gereksiz sıçramaları sert bir şekilde cezalandırır.
+
+3) PARAMETRE SEÇİMİNİN ETKİSİ:
+   - P1 ve P2 = 0 olursa: Yarı-küresel optimizasyon devre dışı kalır, harita gürültüye boğulur (Panel A).
+   - P1 ve P2 Optimal (P1=10, P2=80): Düz yüzeyler pürüzsüzleşir, nesne kenarları jilet gibi korunur (Panel B).
+   - P1 ve P2 Çok Yüksek (P1=50, P2=400): Model nesne kenarlarındaki gerçek derinlik sıçramalarını bile
+     cezalandırır; ön plan nesneleri arka plana 'akmaya' ve kenarlar yuvarlanmaya başlar (Panel C).
+
+2. DENEYSEL SÜRE ÖLÇÜMLERİ:
+- Çözünürlük: 384 x 288 piksel | 4 Yönlü Dinamik Programlama
+- P1=0, P2=0 Süresi:       20.57 ms
+- P1=10, P2=80 Süresi:     104.57 ms
+- P1=50, P2=400 Süresi:    104.61 ms
+================================================================================
