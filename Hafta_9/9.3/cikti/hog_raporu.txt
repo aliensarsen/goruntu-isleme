@@ -1,0 +1,23 @@
+================================================================================
+HAFTA 9 - ÖDEV 9.3: HOG (HISTOGRAM OF ORIENTED GRADIENTS) RAPORU
+================================================================================
+
+Girdi Görüntüsü: ornek_resim.png (384x288 piksel)
+Hücre Boyutu: 8x8 px -> 48x36 = 1728 hücre
+Blok Boyutu: 2x2 hücre (%50 örtüşmeli) -> 47x35 = 1645 blok
+Yön Sele Sayısı: 9 (0..180 derece, 20 derece aralıkla)
+Toplam HOG Öznitelik Boyutu: 47 x 35 x 2 x 2 x 9 = 59220
+Normalizasyon Yöntemi: L2-Hys (kırpma eşiği = 0.2)
+Çalışma Süresi: 16.19 ms
+
+GENEL YÖN DAĞILIMI (Toplam Gradyan Ağırlığı):
+  Sele 0 (  0° -  20°):     335781.2
+  Sele 1 ( 20° -  40°):     132046.3
+  Sele 2 ( 40° -  60°):     106169.8
+  Sele 3 ( 60° -  80°):     147114.4
+  Sele 4 ( 80° - 100°):     490521.0
+  Sele 5 (100° - 120°):     157196.1
+  Sele 6 (120° - 140°):     100502.0
+  Sele 7 (140° - 160°):     119894.9
+  Sele 8 (160° - 180°):     353475.2
+================================================================================

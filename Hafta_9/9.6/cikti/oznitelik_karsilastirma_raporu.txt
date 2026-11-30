@@ -1,0 +1,16 @@
+====================================================================================
+HAFTA 9 - ÖDEV 9.6: ÖZNİTELİK ÇIKARICILARI KARŞILAŞTIRMALI BENCHMARK RAPORU
+====================================================================================
+
+Test Görüntüsü: ornek_resim.png (384x288 px) | 10 Tekrarlı Medyan Süre
+
+Yöntem         |  Süre (ms) | Çıktı / Boyut            | Kategori
+------------------------------------------------------------------------------------
+Color Hist.    |       0.38 | 512 (8³ BGR)             | Global Renk
+FAST           |       0.27 | 1170 köşe (0 B)          | Dedektör
+LBP            |       0.68 | 256 / 59 sele            | Doku (Texture)
+BRIEF          |       1.85 | 500×32 B (256-bit)       | İkili Tanımlayıcı
+ORB            |       2.28 | 493×32 B (256-bit)       | Dedektör + İkili
+HOG            |       3.39 | 59,220 float32           | Şekil / Gradyan
+SIFT           |       9.78 | 717×512 B (128-D)        | Dedektör + Float
+====================================================================================

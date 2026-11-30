@@ -1,0 +1,12 @@
+================================================================================
+HAFTA 9 - ÖDEV 9.2: LBP (LOCAL BINARY PATTERNS) ÖZNİTELİK RAPORU
+================================================================================
+
+Girdi Görüntüsü: ornek_resim.png (384x288 piksel)
+Temel LBP (P=8, R=1) Süresi: 0.86 ms
+Uniform LBP (59 sele) Dönüşüm Süresi: 0.34 ms
+Uniform Desen Kapsama Oranı (U <= 2): %79.43
+4x4 Uzamsal Izgara LBP Öznitelik Vektörü Boyutu: 944 (16 x 59)
+Monotonik Işık Değişimi (0.7*I + 30) Uyum Oranı: %85.69
+En Sık Görülen Temel LBP Kodu: 255 (Frekans: 13706)
+================================================================================

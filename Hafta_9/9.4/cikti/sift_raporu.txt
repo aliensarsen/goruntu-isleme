@@ -1,0 +1,12 @@
+================================================================================
+HAFTA 9 - ÖDEV 9.4: SIFT (SCALE-INVARIANT FEATURE TRANSFORM) RAPORU
+================================================================================
+
+Girdi Görüntüsü: ornek_resim.png (384x288 piksel)
+Tespit Edilen Anahtar Nokta Sayısı: 717
+Tanımlayıcı Boyutu ve Tipi: (717, 128) (float32, 128 x 4 = 512 bayt/nokta)
+Çalışma Süresi: 11.51 ms
+Anahtar Nokta Ölçeği (px): min=1.80, ort=4.77, maks=47.28
+Yönelim Açısı Aralığı: 0.1° - 359.9°
+30° Dönme + 0.85x Ölçek Değişmezliği (Lowe Ratio 0.75): 431 kararlı eşleşme
+================================================================================

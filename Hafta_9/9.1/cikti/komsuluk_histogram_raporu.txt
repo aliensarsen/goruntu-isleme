@@ -1,0 +1,27 @@
+================================================================================
+HAFTA 9 - ÖDEV 9.1: n x n KOMŞULUKTA 8-SELELİ PARLAKLIK HİSTOGRAMI RAPORU
+================================================================================
+
+Girdi Görüntüsü: ornek_resim.png (384x288 piksel)
+Saf Döngü vs Vektörize Doğrulama Farkı (60x60 ROI, n=5): 0 piksel
+
+1. SAYISAL SONUÇLAR:
+   - n= 3x3  | Süre:   3.80 ms | PSNR: 20.86 dB | Değerler: [0, 32, 64, 96, 128, 160, 192, 224]
+   - n= 5x5  | Süre:   2.12 ms | PSNR: 20.47 dB | Değerler: [0, 32, 64, 96, 128, 160, 192, 224]
+   - n= 9x9  | Süre:   3.36 ms | PSNR: 18.95 dB | Değerler: [0, 32, 64, 96, 128, 160, 192, 224]
+   - n=15x15 | Süre:   2.63 ms | PSNR: 17.62 dB | Değerler: [0, 32, 64, 96, 128, 160, 192, 224]
+
+2. GÖRSEL VE KURAMSAL İNCELEME:
+   a) Neden 32 ile Çarpılır?
+      8-seleli histogramın sele ID'leri yalnızca {0, 1, 2, 3, 4, 5, 6, 7} aralığındadır.
+      8-bit (0..255) bir görüntü dosyasına doğrudan kaydedildiğinde tüm pikseller siyaha
+      çok yakın görünür. 32 ile çarpıldığında (256 / 8 = 32) sele ID'leri 0..224 dinamik
+      aralığına yayılarak insan gözüyle incelenebilir hale gelir.
+
+   b) İşlemin Görüntü Üzerindeki Etkisi (Yerel Mod Filtresi + Kuantalama):
+      - Bu işlem matematiksel olarak '3-bit (8 seviye) nicemleme' ile 'n x n yerel mod
+        (en sık tekrar eden değer) filtresi'nin birleşimidir.
+      - Ortalama (Mean) filtreden farklı olarak ara tonlar üretmez; keskin nesne
+        kenarlarını korurken doku ve gürültüyü düzleştirir (posterizasyon / çizgi film etkisi).
+      - n büyüdükçe (3 -> 5 -> 9 -> 15) ince detaylar elenir, büyük homojen bölgeler baskınlaşır.
+================================================================================

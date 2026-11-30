@@ -110,16 +110,30 @@
 
 ---
 
+## 📂 Hafta 9: Öznitelik Çıkarımı ve Yerel Görüntü Tanımlayıcıları (Feature Extraction)
+
+| Ödev Kodu | Konu | Çıktılar / Rapor | Bağlantı |
+| :---: | :--- | :--- | :---: |
+| **9.1** | **$n \times n$ Komşulukta 8-Seleli Parlaklık Histogramı (Baskın Sele ID $\times 32$)**<br>• Her pikselin $n \times n$ komşuluğunda 8-seleli histogram ve en yüksek sele ID ataması<br>• Parlaklığın 32 ile çarpılarak kenar koruyan mod filtresi / 3-bit posterizasyon incelemesi | `mod_8sele_n5_x32.png`<br>`komsuluk_8sele_paneli.png`<br>`komsuluk_histogram_raporu.txt` | [📂 İncele](Hafta_9/9.1/) |
+| **9.2** | **LBP (Local Binary Patterns) Öznitelik Çıkarımı ve Görselleştirme**<br>• Sıfırdan 8-komşulu ($P=8, R=1$) temel LBP ve 59-seleli Uniform LBP ($\text{LBP}^{u2}_{8,1}$)<br>• $4 \times 4$ uzamsal LBP öznitelik vektörü (944 boyut) ve monotonik ışık değişmezliği | `lbp_oznitelik_resmi.png`<br>`lbp_uniform_renkli.png`<br>`lbp_analiz_paneli.png` | [📂 İncele](Hafta_9/9.2/) |
+| **9.3** | **HOG (Histogram of Oriented Gradients) Öznitelik Çıkarımı ve Görselleştirme**<br>• Sıfırdan Dalal & Triggs ($8\times 8$ hücre, 9 yön, $2\times 2$ blok L2-Hys, $59{,}220$ boyut)<br>• Hücre bazlı yönlendirilmiş gradyan (HOG glyph) ve görüntü bindirme görselleştirmesi | `hog_oznitelik_resmi.png`<br>`hog_overlay.png`<br>`hog_analiz_paneli.png` | [📂 İncele](Hafta_9/9.3/) |
+| **9.4** | **SIFT (Scale-Invariant Feature Transform) Öznitelik Çıkarımı**<br>• $717$ ölçek/yönelim anahtar noktası, 128-B `float32` tanımlayıcı ve DoG tepkisi<br>• $30^\circ$ dönme + $0.85\times$ ölçek değişmezliği testi (Lowe Ratio 0.75: $431$ eşleşme) | `sift_oznitelik_resmi.png`<br>`sift_donme_olcek_eslesme.png`<br>`sift_analiz_paneli.png` | [📂 İncele](Hafta_9/9.4/) |
+| **9.5** | **ORB (Oriented FAST and Rotated BRIEF) Öznitelik Çıkarımı**<br>• $493$ yönelimli FAST noktası ve 256-bit (32 B) ikili rBRIEF tanımlayıcı ($2.37\text{ ms}$, $4\times$ hızlı)<br>• 256-bit ikili tanımlayıcı matrisi ve Hamming mesafesi eşleştirme testi ($258$ eşleşme) | `orb_oznitelik_resmi.png`<br>`orb_donme_olcek_eslesme.png`<br>`orb_analiz_paneli.png` | [📂 İncele](Hafta_9/9.5/) |
+| **9.6** | **FAST, BRIEF, ORB, HOG, SIFT, LBP, Color Histogram Karşılaştırma Raporu**<br>• 7 yöntemin avantaj/dezavantaj araştırması, karar matrisi ve kullanım rehberi<br>• Aynı sahne üzerinde 10 tekrarlı medyan hız benchmarkı ve yetenek ısı haritası | `oznitelik_karsilastirma_paneli.png`<br>`oznitelik_karsilastirma_raporu.txt`<br>`README.md` | [📂 İncele](Hafta_9/9.6/) |
+
+---
+
 ## 🛠️ Genel Gereksinimler ve Çalıştırma
 ```bash
 pip install opencv-python numpy matplotlib
 ```
 Herhangi bir ödevi çalıştırmak için ilgili klasöre gidip `main.py` dosyasını çalıştırmanız yeterlidir:
 ```bash
-cd Hafta_8/8.1 && python3 main.py
-cd Hafta_8/8.2 && python3 main.py
-cd Hafta_8/8.3 && python3 main.py
-cd Hafta_8/8.4 && python3 main.py
-cd Hafta_8/8.5 && python3 main.py
+cd Hafta_9/9.1 && python3 main.py
+cd Hafta_9/9.2 && python3 main.py
+cd Hafta_9/9.3 && python3 main.py
+cd Hafta_9/9.4 && python3 main.py
+cd Hafta_9/9.5 && python3 main.py
+cd Hafta_9/9.6 && python3 main.py
 ```
 *(Tüm betikler resim parametresi verilmediğinde sentetik renkli bir görsel üretip otomatik olarak testleri tamamlar).*

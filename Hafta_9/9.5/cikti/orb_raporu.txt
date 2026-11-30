@@ -1,0 +1,12 @@
+================================================================================
+HAFTA 9 - ÖDEV 9.5: ORB (ORIENTED FAST AND ROTATED BRIEF) RAPORU
+================================================================================
+
+Girdi Görüntüsü: ornek_resim.png (384x288 piksel)
+Tespit Edilen ORB Anahtar Nokta Sayısı: 493
+Tanımlayıcı Boyutu ve Tipi: (493, 32) (uint8, 32 bayt = 256 bit/nokta)
+ORB Süresi: 2.37 ms (SIFT: 9.58 ms -> 4.0x daha hızlı)
+Bellek Tasarrufu: SIFT (512 B/nokta) vs ORB (32 B/nokta) -> 16x daha az bellek
+Piramit Seviye Dağılımı (0..7): [109, 90, 75, 63, 52, 44, 36, 24]
+30° Dönme + 0.85x Ölçek Hamming (<=50 bit): 258 eşleşme
+================================================================================
