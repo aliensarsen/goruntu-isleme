@@ -1,0 +1,32 @@
+====================================================================================
+HAFTA 10 - ÖDEV 10.1: FİKSTÜRDE TEK PARÇA BULMA (6 YÖNTEM ANALİZ RAPORU)
+====================================================================================
+
+Yöntem             | A Merkez   | A Durum  | Arka Plan Ayrım | B(Eğimli) Durum
+------------------------------------------------------------------------------------
+TM_SQDIFF          | (100,320)  | DOĞRU    | % 44.24         | DOĞRU
+TM_SQDIFF_NORMED   | (100,320)  | DOĞRU    | % 33.98         | DOĞRU
+TM_CCORR           | (430,210)  | DOĞRU    | %  9.89         | YANILDI (55.9px)
+TM_CCORR_NORMED    | (100,320)  | DOĞRU    | % 44.23         | DOĞRU
+TM_CCOEFF          | (210,210)  | DOĞRU    | % 78.59         | DOĞRU
+TM_CCOEFF_NORMED   | (100,430)  | DOĞRU    | % 78.35         | DOĞRU
+
+YORUM VE NEDENLERİ:
+1. TM_SQDIFF & TM_SQDIFF_NORMED: Kareler farkı (hata) ölçtüğü için en iyi eşleşme
+   minLoc noktasındadır. Temiz ışıklı fikstur_A'da doğru parçayı keskin biçimde bulur.
+   Ancak ışık şiddeti değiştiğinde (eğimli ışık) mutlak farklar büyüdüğü için hassastır.
+
+2. TM_CCORR (En Zayıf / Yanıltıcı Yöntem): Ortalamayı çıkarmadan doğrudan çarpım
+   toplamı (sum T*I) alır. Bu nedenle fikstur_A'da bile parlak metal arka plan ile
+   parça arasında yalnızca ~%10.0 skor ayrımı kalır; skor haritasında parçalar arka
+   plandan net ayrılmaz. Eğimli ışıklı fikstur_B'de ise en parlak arka plan bölgesine
+   çekilerek TAMAMEN YANILIR (55.9 px sapma).
+
+3. TM_CCORR_NORMED: Enerji normalizasyonu yapsa da ortalama çıkarılmadığı için DC
+   parlaklık bileşeni baskındır; arka plan bile 0.94 skor alır (dar dinamik aralık).
+
+4. TM_CCOEFF & TM_CCOEFF_NORMED (En Güvenilir Yöntem): Hem şablondan hem görüntü
+   penceresinden ortalama parlaklık çıkarıldığı (zero-mean) ve TM_CCOEFF_NORMED
+   standart sapmayla normalize edildiği için parlaklık kayması (bias) ve kontrast
+   değişiminden bağımsızdır. Parçalar +0.999, arka plan ~0.00 skoruyla jilet gibi ayrılır.
+====================================================================================

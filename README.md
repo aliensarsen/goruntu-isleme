@@ -123,17 +123,28 @@
 
 ---
 
+## 📂 Hafta 10: Şablon Eşleştirme (Template Matching), Fikstür Kontrolü ve Video Parça Sayımı
+
+| Ödev Kodu | Konu | Çıktılar / Rapor | Bağlantı |
+| :---: | :--- | :--- | :---: |
+| **10.1** | **Fikstürde Tek Parça Bulma (6 Farklı `matchTemplate` Yöntemi)**<br>• `fikstur_A.png` üzerinde 6 yöntem, `cv2.minMaxLoc` ve yan yana 6 skor haritası<br>• `TM_CCORR` zayıflığı (%9.9 ayrım) ve eğimli ışıkta (`fikstur_B`) $55.9\text{ px}$ yanılma analizi | `alti_yontem_skor_haritalari.png`<br>`alti_yontem_tespitler.png`<br>`tek_parca_raporu.txt` | [📂 İncele](Hafta_10/10.1/) |
+| **10.2** | **Fikstür Doluluk Kontrolü (`TM_CCOEFF_NORMED` + `cv2.dnn.NMSBoxes`)**<br>• Her iki fikstürde 24 cebin doğru/boş/ters-eğik/kusurlu raporu (**24/24 = %100**)<br>• `fikstur_B` üzerinde `0.60` (19 tespit, kusurlu geçti) vs `0.80` (18 tespit, kusurlu elendi) yorumu | `fikstur_kontrol_paneli.png`<br>`fikstur_B_esik_06_vs_08.png`<br>`fikstur_doluluk_raporu.txt` | [📂 İncele](Hafta_10/10.2/) |
+| **10.3** | **Kendi Eşleştirme Fonksiyonlarımız (`my_ssd` ve `my_ncc` — Saf NumPy)**<br>• OpenCV `TM_SQDIFF` ve `TM_CCOEFF_NORMED` ile piksel farkı ($\sim 10^{-6}$) ve süre kıyası<br>• `fikstur_B` eğimli ışıkta `my_ssd` ($17\times$ sapma) vs `my_ncc` ($0.93$–$0.96$ sabit) analizi | `my_ssd_vs_my_ncc_paneli.png`<br>`kendi_eslestirme_raporu.txt` | [📂 İncele](Hafta_10/10.3/) |
+| **10.4** | **Konveyör Videolarında Parça Sayımı ($x = 480$ Çizgisi)**<br>• `konveyor_kolay.mp4`: **19/19 (%100)**, `konveyor_zor.mp4`: **14/14 (%100, 0 FP)**<br>• Merkez izleyici (centroid tracker) ile tekil sayım ve sayaçlı çıktı videoları | `sayim_konveyor_kolay.mp4`<br>`sayim_konveyor_zor.mp4`<br>`konveyor_sayim_ozet_paneli.png` | [📂 İncele](Hafta_10/10.4/) |
+| **10.5** | **Zor Videoda Eşik Taraması ($0.50 \rightarrow 0.90$) ve Şablon Analizi**<br>• Hedef kaçışı ($\ge 0.89$), kare pul FP ($\le 0.70$), somun FP ($\le 0.59$), güvenli aralık `[0.71, 0.88]`<br>• Fikstür şablonuyla videoda `0.80` eşiğinde 0/14 tespit ve sahne-uyumlu şablon açıklaması | `esik_ve_sablon_analiz_paneli.png`<br>`sablonlar_karsilastirma.png`<br>`esik_ve_sablon_raporu.txt` | [📂 İncele](Hafta_10/10.5/) |
+
+---
+
 ## 🛠️ Genel Gereksinimler ve Çalıştırma
 ```bash
 pip install opencv-python numpy matplotlib
 ```
 Herhangi bir ödevi çalıştırmak için ilgili klasöre gidip `main.py` dosyasını çalıştırmanız yeterlidir:
 ```bash
-cd Hafta_9/9.1 && python3 main.py
-cd Hafta_9/9.2 && python3 main.py
-cd Hafta_9/9.3 && python3 main.py
-cd Hafta_9/9.4 && python3 main.py
-cd Hafta_9/9.5 && python3 main.py
-cd Hafta_9/9.6 && python3 main.py
+cd Hafta_10/10.1 && python3 main.py
+cd Hafta_10/10.2 && python3 main.py
+cd Hafta_10/10.3 && python3 main.py
+cd Hafta_10/10.4 && python3 main.py
+cd Hafta_10/10.5 && python3 main.py
 ```
 *(Tüm betikler resim parametresi verilmediğinde sentetik renkli bir görsel üretip otomatik olarak testleri tamamlar).*

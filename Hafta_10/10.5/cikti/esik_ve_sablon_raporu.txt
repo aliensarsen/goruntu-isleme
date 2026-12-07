@@ -1,0 +1,43 @@
+======================================================================================
+HAFTA 10 - ÖDEV 10.5: ZOR VİDEODA EŞİK VE ŞABLON ANALİZ RAPORU
+======================================================================================
+
+1. sablon_konveyor.png İLE EŞİK TARAMASI (0.50 -> 0.90):
+   Eşik | Toplam | Hedef(/14) | Kaçan | Kare Pul(/4) | Somun(/3) | Gürültü
+   --------------------------------------------------------------------------
+   0.50 |     21 |         14 |     0 |            4 |         3 |       0
+   0.55 |     21 |         14 |     0 |            4 |         3 |       0
+   0.60 |     18 |         14 |     0 |            4 |         0 |       0
+   0.65 |     18 |         14 |     0 |            4 |         0 |       0
+   0.70 |     18 |         14 |     0 |            4 |         0 |       0
+   0.75 |     14 |         14 |     0 |            0 |         0 |       0
+   0.80 |     14 |         14 |     0 |            0 |         0 |       0
+   0.85 |     14 |         14 |     0 |            0 |         0 |       0
+   0.90 |     10 |         10 |     4 |            0 |         0 |       0
+
+2. KRİTİK EŞİK SINIRLARI (0.01 Adımlı İnce Tarama):
+   - Hedef parçaların kaçmaya başladığı eşik          : >= 0.89
+   - Kare pulların (square) yanlış sayılmaya başladığı: <= 0.70
+   - Altıgen somunların (hex) yanlış sayılmaya başlad.: <= 0.59
+   - Hatasız (14/14, 0 FP) Güvenli Çalışma Aralığı    : [0.71, 0.88]
+
+3. FİKSTÜR ŞABLONU (sablon_parca.png) İLE VİDEO TESTİ:
+   Eşik | Toplam | Hedef(/14) | Kaçan | Kare Pul(/4) | Somun(/3)
+   --------------------------------------------------------------
+   0.50 |     14 |         14 |     0 |            0 |         0
+   0.60 |     14 |         14 |     0 |            0 |         0
+   0.65 |     10 |         10 |     4 |            0 |         0
+   0.70 |      8 |          8 |     6 |            0 |         0
+   0.75 |      0 |          0 |    14 |            0 |         0
+   0.80 |      0 |          0 |    14 |            0 |         0
+
+4. ŞABLON NEDEN ARANDIĞI SAHNEDEN KIRPILMALIDIR?
+   - Template matching (şablon eşleştirme), yalnızca parçayı değil şablon dikdörtgeni
+     içindeki TÜM pikselleri (arka plan + köşeler + kenar gölgesi) korelasyona katar.
+   - sablon_parca.png (68x68) parlak fırçalanmış metal fikstür yüzeyi ve dairesel cep
+     duvarını içerirken; konveyör videosundaki parçalar koyu kauçuk bant üzerindedir.
+   - Bu arka plan, kenar kontrastı ve hafif ölçek (68x68 vs 66x66) uyuşmazlığı nedeniyle
+     hedef parçaların korelasyonu ~0.95'ten ~0.61-0.74 bandına çöker.
+   - Sonuç: Standart 0.80 eşiğinde fikstür şablonu 14 parçadan 0'ını yakalar! Eşik
+     düşürülse bile (0.60-0.70) dönme ve ışık değişiminde ciddi parça kaçırmaları oluşur.
+======================================================================================

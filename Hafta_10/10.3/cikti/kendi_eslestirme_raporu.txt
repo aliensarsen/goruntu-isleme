@@ -1,0 +1,28 @@
+====================================================================================
+HAFTA 10 - ÖDEV 10.3: SAF NUMPY my_ssd VE my_ncc KARŞILAŞTIRMA RAPORU
+====================================================================================
+
+1. OPENCV DOĞRULAMA VE ÇALIŞMA SÜRESİ KIYASLAMASI (fikstur_A.png, 750x530):
+   - my_ssd  ( 1428.4 ms) vs cv2.TM_SQDIFF        (10.65 ms) -> OpenCV 134.1x hızlı
+     Ortalama Mutlak Fark: 15.9667 (Bağıl fark: 1.19e-06)
+   - my_ncc  ( 2662.0 ms) vs cv2.TM_CCOEFF_NORMED (10.89 ms) -> OpenCV 244.4x hızlı
+     Ortalama Mutlak Fark: 1.96e-06 | Maks Fark: 5.65e-05
+   Not: OpenCV arka planda O(N log N) karmaşıklıklı 2B FFT ve C++ SIMD kullandığı için
+   uzamsal O(H*W*th*tw) döngüsüne göre ~100-250x daha hızlıdır; sayısal sonuçlar ise
+   float32 FFT yuvarlama hassasiyeti (~1e-6) dahilinde birebir aynıdır.
+
+2. EĞİMLİ IŞIK (fikstur_B.png) DAYANIKLILIK ANALİZİ:
+   - my_ssd (17 doğru parça): min=1,241,841, maks=21,118,652 (17.0x yayılım!)
+     En düşük boş cep SSD: 21,401,876 -> Boş ceplerle karışan doğru parça: 0/17
+   - my_ncc (17 doğru parça): min=0.9305, maks=0.9597 (Yalnızca 0.0292 fark)
+     En yüksek boş cep NCC: 0.0514 -> Boş ceplerle karışan doğru parça: 0/17
+
+   NEDEN my_ncc EĞİMLİ IŞIKTA DAYANIKLIDIR?
+   Eğimli ışık ve vinyet, her yerel pencereye doğrusal bir parlaklık dönüşümü uygular:
+      I_yeni = a * I + b  (a: yerel kazanç/kontrast, b: parlaklık kayması/bias)
+   - my_ssd doğrudan (a*I + b - T)^2 hesapladığı için b kayması ve a çarpanı hatayı
+     karesel olarak büyütür; karanlık köşedeki sağlam parçalar yüksek SSD verir.
+   - my_ncc önce her pencerenin kendi ortalamasını çıkararak b kaymasını TAMAMEN SİLER,
+     ardından standart sapmaya (L2 normuna) bölerek a çarpanını da İPTAL EDER.
+     Dolayısıyla NCC, doğrusal ışık değişimlerine (a > 0, b in R) matematiksel olarak değişmezdir.
+====================================================================================

@@ -1,0 +1,26 @@
+====================================================================================
+HAFTA 10 - ÖDEV 10.4: KONVEYÖR VİDEOLARINDA PARÇA SAYIMI RAPORU
+====================================================================================
+
+Kullanılan Şablon: sablon_konveyor.png (66x66) | Yöntem: TM_CCOEFF_NORMED + NMS
+Eşik: 0.80 | Sayım Çizgisi: x = 480 (Soldan Sağa)
+
+--- konveyor_kolay.mp4 ---
+  Sayılan Hedef Parça   : 19
+  Gerçek Hedef Parça    : 19 (Sayılmaması gereken diğer parça: 0)
+  Doğruluk              : %100.0 (Tam Eşleşme)
+  Ort. Geçiş Kare Farkı : 0.05 kare
+  İşlem Süresi / Hız    : 8.77 sn (68.4 FPS)
+  Gerçek Geçiş Kareleri : [115, 142, 177, 207, 241, 260, 284, 319, 344, 361, 394, 420, 439, 466, 497, 519, 545, 574, 598]
+  Bulunan Geçiş Kareleri: [115, 142, 177, 207, 241, 260, 284, 319, 344, 361, 394, 419, 439, 466, 497, 519, 545, 574, 598]
+
+--- konveyor_zor.mp4 ---
+  Sayılan Hedef Parça   : 14
+  Gerçek Hedef Parça    : 14 (Sayılmaması gereken diğer parça: 7)
+  Doğruluk              : %100.0 (Tam Eşleşme)
+  Ort. Geçiş Kare Farkı : 0.07 kare
+  İşlem Süresi / Hız    : 9.30 sn (64.5 FPS)
+  Gerçek Geçiş Kareleri : [113, 125, 164, 192, 209, 242, 261, 292, 364, 396, 412, 443, 482, 573]
+  Bulunan Geçiş Kareleri: [113, 124, 164, 192, 209, 242, 261, 292, 364, 396, 412, 443, 482, 573]
+
+====================================================================================
