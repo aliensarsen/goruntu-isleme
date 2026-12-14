@@ -1,0 +1,61 @@
+==============================================================================================
+HAFTA 11 - ÖDEV 11.3: İKİ ÖZNİTELİK VEKTÖRÜ YAKINLIK ÖLÇÜTLERİ RAPORU
+==============================================================================================
+
+Girdi Görüntüsü: ornek_resim.png (384x288 piksel)
+
+1. OPENCV cv2.compareHist DOĞRULAMASI (Saf NumPy vs OpenCV Mutlak Hata):
+   - Histogram Kesişimi : 0.000e+00
+   - Bhattacharyya      : 5.650e-13
+   - Ki-Kare (4x alt)   : 0.000e+00
+
+2. SEÇİLİ ROI ÇİFTLERİ İÇİN 6 ÖLÇÜT KARŞILAŞTIRMASI (48-B RGB Histogramı):
+Çift                                    Öklid↓   Manh.↓  Kosinüs↑  Ki-Kare↓  Kesişim↑  Bhatt.↓
+----------------------------------------------------------------------------------------------
+Aynı Nesne (Lamba-1 vs Lamba-2)         0.0153   0.0715    0.9982    0.0031    0.9643   0.0396
+Aynı Nesne+Işık (Büst-1 vs Büst-2)      0.2159   0.8253    0.5896    0.2456    0.5873   0.3998
+Farklı Nesne (Lamba-1 vs Büst-1)        0.2536   1.2112    0.3407    0.4657    0.3944   0.5836
+Farklı Nesne (Lamba-1 vs Klasörler)     0.3530   1.1609    0.3773    0.4485    0.4196   0.5517
+Farklı Nesne (Büst-1 vs Poster)         0.3556   1.6444    0.1624    0.7239    0.1778   0.7680
+
+3. TOP-1 EN YAKIN KOMŞU EŞLEŞTİRME SONUÇLARI:
+   Renk (Bhattacharyya↓)   : 4/4 (%100)
+     - Lamba-1            -> Lamba-2 (Kayık)    (skor=0.0396) [DOĞRU]
+     - Lamba-2 (Kayık)    -> Lamba-1            (skor=0.0396) [DOĞRU]
+     - Büst-1             -> Büst-2 (+Parlak)   (skor=0.3998) [DOĞRU]
+     - Büst-2 (+Parlak)   -> Büst-1             (skor=0.3998) [DOĞRU]
+   LBP  (Ki-Kare↓)         : 4/4 (%100)
+     - Lamba-1            -> Lamba-2 (Kayık)    (skor=0.0100) [DOĞRU]
+     - Lamba-2 (Kayık)    -> Lamba-1            (skor=0.0100) [DOĞRU]
+     - Büst-1             -> Büst-2 (+Parlak)   (skor=0.0599) [DOĞRU]
+     - Büst-2 (+Parlak)   -> Büst-1             (skor=0.0599) [DOĞRU]
+   HOG  (Kosinüs↑)         : 4/4 (%100)
+     - Lamba-1            -> Lamba-2 (Kayık)    (skor=0.8152) [DOĞRU]
+     - Lamba-2 (Kayık)    -> Lamba-1            (skor=0.8152) [DOĞRU]
+     - Büst-1             -> Büst-2 (+Parlak)   (skor=0.8118) [DOĞRU]
+     - Büst-2 (+Parlak)   -> Büst-1             (skor=0.8118) [DOĞRU]
+   Birleşik (Kosinüs↑)     : 4/4 (%100)
+     - Lamba-1            -> Lamba-2 (Kayık)    (skor=0.9359) [DOĞRU]
+     - Lamba-2 (Kayık)    -> Lamba-1            (skor=0.9359) [DOĞRU]
+     - Büst-1             -> Büst-2 (+Parlak)   (skor=0.7394) [DOĞRU]
+     - Büst-2 (+Parlak)   -> Büst-1             (skor=0.7394) [DOĞRU]
+
+4. HIZ ÖLÇÜMÜ (128-B Vektör, 5.000 Tekrar Ortalaması):
+   - Öklid (L2)              :   1.90 µs/karşılaştırma
+   - Manhattan (L1)          :   1.73 µs/karşılaştırma
+   - Kosinüs Benzerliği      :   3.43 µs/karşılaştırma
+   - Ki-Kare (Chi-Square)    :   3.66 µs/karşılaştırma
+   - Histogram Kesişimi      :   1.47 µs/karşılaştırma
+   - Bhattacharyya           :   6.64 µs/karşılaştırma
+
+5. HANGİ ÖLÇÜT NE ZAMAN TERCİH EDİLMELİ?
+   - Öklid (L2)         : Genel amaçlı, L2-normalize sürekli vektörlerde (HOG, CNN).
+   - Manhattan (L1)     : Aykırı değerlere (outlier) L2'den daha dayanıklı.
+   - Kosinüs Benzerliği : Vektör büyüklüğünden bağımsız açı ölçümü; yüksek boyutlu HOG
+                          ve birleşik vektörlerde en kararlı sonuçları verir.
+   - Ki-Kare (χ²)       : LBP ve renk histogramlarında düşük olasılıklı sele farklarını
+                          ağırlıklandırarak ince doku ayrımlarını güçlendirir.
+   - Histogram Kesişimi : Hızlı ve kısmi örtüşmeye (occlusion) dayanıklıdır.
+   - Bhattacharyya      : İki olasılık dağılımı arasındaki istatistiksel örtüşmeyi
+                          [0, 1] aralığında kararlı biçimde ölçer (MeanShift/CamShift).
+==============================================================================================

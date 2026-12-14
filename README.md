@@ -145,16 +145,24 @@
 
 ---
 
+## 📂 Hafta 11: ROI Öznitelik Vektörleri ve Vektör Yakınlık Ölçütleri
+
+| Ödev Kodu | Konu | Çıktılar / Rapor | Bağlantı |
+| :---: | :--- | :--- | :---: |
+| **11.1** | **ROI Renk Histogramı Öznitelik Vektörü**<br>• 4 farklı ROI için 48-B 1B RGB (sıfırdan NumPy, `cv2.calcHist` farkı `0.00e+00`) ve 128-B 3B HSV vektörleri<br>• Farklı alanlı ROI'ler için $L_1$ ve $L_2$ normalizasyonu ve `.npz` vektör kaydı | `roi_renk_histogram_paneli.png`<br>`roi_secimi.png`<br>`roi_renk_raporu.txt` | [📂 İncele](Hafta_11/11.1/) |
+| **11.2** | **ROI LBP Histogramı, HOG ve Diğer Öznitelik Vektörleri**<br>• $64\times 64$ kanonik pencereden Uniform LBP (295-B), HOG (1.764-B), SIFT/ORB havuz (256-B), İstat+Hu (13-B)<br>• Blok-bazlı $L_2$-normalize 2.120 boyutlu birleşik süper öznitelik vektörü | `roi_coklu_oznitelik_paneli.png`<br>`roi_coklu_oznitelik_vektorleri.npz`<br>`roi_oznitelik_vektorleri_raporu.txt` | [📂 İncele](Hafta_11/11.2/) |
+| **11.3** | **İki Öznitelik Vektörü Yakınlık ve Benzerlik Ölçütleri**<br>• Saf NumPy ile 6 ölçüt ($L_2$, $L_1$, Kosinüs, $\chi^2$, Kesişim, Bhattacharyya) ve `cv2.compareHist` doğrulaması<br>• 6 ROI üzerinde $6\times 6$ benzerlik/mesafe matrisleri ve tüm modalitelerde **4/4 (%100)** Top-1 eşleştirme | `vektor_yakinlik_matrisleri.png`<br>`yakinlik_olcutleri_raporu.txt` | [📂 İncele](Hafta_11/11.3/) |
+
+---
+
 ## 🛠️ Genel Gereksinimler ve Çalıştırma
 ```bash
 pip install opencv-python numpy matplotlib
 ```
 Herhangi bir ödevi çalıştırmak için ilgili klasöre gidip `main.py` dosyasını çalıştırmanız yeterlidir:
 ```bash
-cd Hafta_10/10.1 && python3 main.py
-cd Hafta_10/10.2 && python3 main.py
-cd Hafta_10/10.3 && python3 main.py
-cd Hafta_10/10.4 && python3 main.py
-cd Hafta_10/10.5 && python3 main.py
+cd Hafta_11/11.1 && python3 main.py
+cd Hafta_11/11.2 && python3 main.py
+cd Hafta_11/11.3 && python3 main.py
 ```
 *(Tüm betikler resim parametresi verilmediğinde sentetik renkli bir görsel üretip otomatik olarak testleri tamamlar).*

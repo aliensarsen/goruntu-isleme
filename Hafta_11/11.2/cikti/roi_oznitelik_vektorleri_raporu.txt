@@ -1,0 +1,32 @@
+========================================================================================
+HAFTA 11 - ÖDEV 11.2: ROI LBP, HOG VE DİĞER ÖZNİTELİK VEKTÖRLERİ RAPORU
+========================================================================================
+
+Girdi Görüntüsü    : ornek_resim.png (384x288 piksel)
+Kanonik ROI Boyutu : 64x64 piksel (tüm ROI'lerden sabit boyutlu vektör garantisi)
+
+ÖZNİTELİK VEKTÖR MİMARİSİ:
+  1. Uniform LBP (Global + 2x2 Izgara) :   295 boyut (59 + 4*59, L2-normalize)
+  2. HOG (8x8 hücre, 2x2 blok, 9 yön)  : 1.764 boyut (7*7*2*2*9, L2-Hys + L2)
+  3. SIFT Havuzlama (Ort + Std)        :   256 boyut (128 + 128, L2-normalize)
+  4. ORB Bit-Yoğunluğu                 :   256 boyut (256-bit rBRIEF ortalaması)
+  5. İstatistik + Kenar + 7 Hu Momenti :    13 boyut (L2-normalize)
+  6. Birleşik Süper Vektör             : 2.120 boyut [RGB(48)|LBP(295)|HOG(1764)|İst(13)]
+
+ROI Adı                 LBP(ms)  HOG(ms)  SIFT kp  ORB kp  Entropi   Kenar%  ||v||2
+----------------------------------------------------------------------------------------
+ROI-1: Turuncu Lamba       0.42     0.66       77     156     6.98    18.3%  1.0000
+ROI-2: Beyaz Büst          0.15     0.60       76     192     7.55    19.2%  1.0000
+ROI-3: Mavi Klasörler      0.11     0.60       32     103     5.55    12.2%  1.0000
+ROI-4: Arka Poster         0.12     0.55       71     123     5.56    10.3%  1.0000
+
+DEĞERLENDİRME:
+  - LBP vektörü yerel mikro-dokuyu (düz yüzey, kenar, köşe) yakalar ve monotonik
+    parlaklık değişimlerine değişmezdir (en hızlı: < 1 ms).
+  - HOG vektörü nesne geometrisini ve baskın kontur yönelimlerini 1.764 boyutta
+    kodlar (ör. Mavi Klasörlerde düşey kenarlar, Lambada eğik kenarlar baskındır).
+  - SIFT ve ORB değişken sayıda anahtar nokta ürettiğinden, sabit uzunluklu vektör
+    elde etmek için istatistiksel havuzlama (mean/std veya bit ortalaması) şarttır.
+  - Farklı öznitelikler birleştirilmeden önce her blok ayrı ayrı L2 normalize
+    edildiğinde, büyük boyutlu HOG'un renk veya şekil bilgisini ezmesi engellenir.
+========================================================================================
