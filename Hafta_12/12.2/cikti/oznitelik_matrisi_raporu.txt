@@ -1,0 +1,20 @@
+====================================================================================
+HAFTA 12 - ÖDEV 12.2: ÖZNİTELİK MATRİSİ (CV_32F) VE ETİKET VEKTÖRÜ (CV_32S) RAPORU
+====================================================================================
+
+Sabit Görüntü Boyutu : 128x128 piksel (INTER_AREA)
+Eğitim Matrisi       : X_egitim (344, 2235), dtype=float32 (OpenCV CV_32F)
+Eğitim Etiketleri    : y_egitim (344, 1), dtype=int32 (OpenCV CV_32S)
+Test Matrisi         : X_test   (147, 2235), dtype=float32 (OpenCV CV_32F)
+Test Etiketleri      : y_test   (147, 1), dtype=int32 (OpenCV CV_32S)
+
+ÖZNİTELİK BLOĞU DİLİMLERİ (Her Blok Bağımsız L2-Normalize):
+  1. Renk Histogramı [   0 :  176] :   176 boyut (48-B 1B RGB + 128-B 3B HSV)
+  2. Uniform LBP     [ 176 :  471] :   295 boyut (59-B Global + 2x2 Izgara 236-B)
+  3. HoG (16x16 h.)  [ 471 : 2235] : 1.764 boyut (7x7 blok x 2x2 hücre x 9 yön)
+  TOPLAM                           : 2235 boyut | Satır L2 Normu = 1.7321 (sqrt(3))
+
+Çıkarım Süresi: Eğitim=0.83 sn, Test=0.35 sn (Ort. 2.40 ms/resim)
+Veri Sızıntısı Kontrolü: Normalizasyon resim bazlı (satır-içi L2) yapıldığı için
+test kümesine ait hiçbir istatistik eğitim sürecine karışmamıştır.
+====================================================================================

@@ -1,0 +1,52 @@
+==============================================================================================
+HAFTA 12 - ÖDEV 12.5: KAPSAMLI DEĞERLENDİRME, ABLATION VE HATA ANALİZİ RAPORU
+==============================================================================================
+
+1. TÜM MODELLERİN TEST KÜMESİ PERFORMANSI (n = 147):
+Model                        Doğruluk    Macro-P    Macro-R   Macro-F1       Hata
+----------------------------------------------------------------------------------------------
+Kendi KNN (L2, k=1)            70.75%     71.15%     70.44%     70.12%    43/147
+Kendi KNN (L2, k=3)            65.31%     65.86%     65.04%     64.21%    51/147
+Kendi KNN (L2, k=5)            70.75%     72.42%     70.37%     69.89%    43/147
+cv2.ml.KNearest (k=1)          70.75%     71.15%     70.44%     70.12%    43/147
+cv2.ml.KNearest (k=3)          63.27%     64.60%     62.89%     61.49%    54/147
+cv2.ml.KNearest (k=5)          70.07%     71.89%     69.56%     68.63%    44/147
+cv2.ml.SVM (Linear)            90.48%     90.35%     90.15%     90.12%    14/147
+cv2.ml.SVM (RBF)               89.80%     89.70%     89.56%     89.59%    15/147
+cv2.ml.RTrees                  93.20%     93.77%     93.19%     92.93%    10/147
+
+2. EN İYİ MODEL (cv2.ml.RTrees) KARIŞIKLIK MATRİSİ (Satır=Gerçek, Sütun=Tahmin):
+                airplanes  Motorbikes       watch      bonsai   butterfly
+airplanes              30           0           0           0           0
+Motorbikes              0          30           0           0           0
+watch                   1           2          22           3           2
+bonsai                  0           0           0          30           0
+butterfly               0           0           0           2          25
+
+3. ÖZNİTELİK GRUBU ABLATION TABLOSU (cv2.ml.RTrees):
+Öznitelik Grubu              Boyut   Doğruluk   Macro-F1 Parametreler          
+----------------------------------------------------------------------------------------------
+Yalnız Renk (176-B)            176     65.99%     65.50% ağaç=250              
+Yalnız LBP (295-B)             295     80.27%     79.80% ağaç=250              
+Yalnız HoG (1.764-B)          1764     94.56%     94.44% ağaç=250              
+Hepsi Birlikte (2.235-B)      2235     93.20%     92.93% ağaç=250              
+
+4. YANLIŞ SINIFLANDIRILAN ÖRNEKLERİN HATA ANALİZİ (8 Örnek):
+----------------------------------------------------------------------------------------------
+  #1 [butterfly/image_0002.jpg]  Gerçek: butterfly  ->  Tahmin: bonsai
+     Olası Neden: Kelebeğin yaprak/dal üzerinde bulunması bonsai dokusuyla örtüşüyor; karanlık aydınlatma ve düşük kontrast.
+  #2 [watch/image_0031.jpg]  Gerçek: watch  ->  Tahmin: Motorbikes
+     Olası Neden: Metalik/koyu dairesel kadran geometrisi motosiklet tekeri hog örüntüsüne benziyor.
+  #3 [watch/image_0109.jpg]  Gerçek: watch  ->  Tahmin: bonsai
+     Olası Neden: Saat arka plan dokusu/çerçevesi bonsai örnekleriyle benzeşmiş.
+  #4 [butterfly/image_0056.jpg]  Gerçek: butterfly  ->  Tahmin: bonsai
+     Olası Neden: Kelebeğin yaprak/dal üzerinde bulunması bonsai dokusuyla örtüşüyor; karanlık aydınlatma ve düşük kontrast.
+  #5 [watch/image_0111.jpg]  Gerçek: watch  ->  Tahmin: airplanes
+     Olası Neden: Düşük renk doygunluğu/gri ton baskınlığı (renk histogramı ayırt ediciliği düşmüş); karmaşık/yüksek dokulu arka plan (kenar oranı %22.2) lbp ve hog'u gürültülemiş.
+  #6 [watch/image_0198.jpg]  Gerçek: watch  ->  Tahmin: butterfly
+     Olası Neden: Saat kadranının dairesel/simetrik deseni kelebek kanat gradyanlarıyla karışmış; düşük renk doygunluğu/gri ton baskınlığı (renk histogramı ayırt ediciliği düşmüş).
+  #7 [watch/image_0222.jpg]  Gerçek: watch  ->  Tahmin: Motorbikes
+     Olası Neden: Metalik/koyu dairesel kadran geometrisi motosiklet tekeri hog örüntüsüne benziyor.
+  #8 [watch/image_0215.jpg]  Gerçek: watch  ->  Tahmin: butterfly
+     Olası Neden: Saat kadranının dairesel/simetrik deseni kelebek kanat gradyanlarıyla karışmış; düşük renk doygunluğu/gri ton baskınlığı (renk histogramı ayırt ediciliği düşmüş).
+==============================================================================================

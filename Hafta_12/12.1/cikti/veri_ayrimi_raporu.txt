@@ -1,0 +1,20 @@
+==================================================================================
+HAFTA 12 - ÖDEV 12.1: CALTECH-101 VERİ KÜMESİ HAZIRLAMA VE AYRIM RAPORU
+==================================================================================
+
+Veri Kümesi       : Caltech-101 (https://data.caltech.edu/records/mzrjq-6wc02)
+Rastgelelik Tohumu: SEED = 42
+Sınıf Başı Üst Sn.: 100 resim
+Katmanlı Ayrım    : %70 Eğitim / %30 Test (sınıf oranları korunmuştur)
+Veri Sızıntısı    : Eğitim ∩ Test = ∅ (0 ortak dosya doğrulandı)
+
+ID   Sınıf           Seçilen   Eğitim     Test   Eğitim %    Test %
+----------------------------------------------------------------------------------
+0    airplanes           100       70       30      70.0%     30.0%
+1    Motorbikes          100       70       30      70.0%     30.0%
+2    watch               100       70       30      70.0%     30.0%
+3    bonsai              100       70       30      70.0%     30.0%
+4    butterfly            91       64       27      70.3%     29.7%
+----------------------------------------------------------------------------------
+TOP  5 Sınıf             491      344      147      70.1%     29.9%
+==================================================================================

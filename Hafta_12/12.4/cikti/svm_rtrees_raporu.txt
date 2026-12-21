@@ -1,0 +1,16 @@
+==============================================================================================
+HAFTA 12 - ÖDEV 12.4: cv2.ml.SVM (trainAuto) VE cv2.ml.RTrees EĞİTİM/YÜKLEME RAPORU
+==============================================================================================
+
+Eğitim Matrisi: (344, 2235) (CV_32F) | Test Matrisi: (147, 2235) (CV_32F)
+
+Model                      Test Acc  Eğitim(s)   Test(ms)   XML(KB)  Seçilen Parametreler
+----------------------------------------------------------------------------------------------
+SVM (Linear, trainAuto)      90.48%       0.37      36.92    7338.5  C=2.5
+SVM (RBF, trainAuto)         89.80%       3.46      44.54    7547.1  C=12.5, gamma=0.03375
+RTrees (Random Forest)       93.20%       0.75      24.16    3366.8  ağaç=250, maxDepth=12, activeVar=47
+
+MODEL KAYIT / YÜKLEME DOĞRULAMASI:
+  - Tüm modeller XML olarak diske kaydedilmiş, bellekten silinmiş ve test aşamasında
+    cv2.ml.SVM_load / cv2.ml.RTrees_load ile yüklenerek %100 özdeş tahmin doğrulaması yapılmıştır.
+==============================================================================================

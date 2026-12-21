@@ -1,0 +1,2524 @@
+{
+  "veri_kumesi": "Caltech-101 (https://data.caltech.edu/records/mzrjq-6wc02)",
+  "seed": 42,
+  "egitim_orani": 0.7,
+  "max_resim_sinif": 100,
+  "siniflar": [
+    "airplanes",
+    "Motorbikes",
+    "watch",
+    "bonsai",
+    "butterfly"
+  ],
+  "ozet": [
+    {
+      "etiket": 0,
+      "sinif": "airplanes",
+      "mevcut": 100,
+      "secilen": 100,
+      "egitim": 70,
+      "test": 30,
+      "egitim_yuzde": 70.0,
+      "test_yuzde": 30.0
+    },
+    {
+      "etiket": 1,
+      "sinif": "Motorbikes",
+      "mevcut": 100,
+      "secilen": 100,
+      "egitim": 70,
+      "test": 30,
+      "egitim_yuzde": 70.0,
+      "test_yuzde": 30.0
+    },
+    {
+      "etiket": 2,
+      "sinif": "watch",
+      "mevcut": 100,
+      "secilen": 100,
+      "egitim": 70,
+      "test": 30,
+      "egitim_yuzde": 70.0,
+      "test_yuzde": 30.0
+    },
+    {
+      "etiket": 3,
+      "sinif": "bonsai",
+      "mevcut": 100,
+      "secilen": 100,
+      "egitim": 70,
+      "test": 30,
+      "egitim_yuzde": 70.0,
+      "test_yuzde": 30.0
+    },
+    {
+      "etiket": 4,
+      "sinif": "butterfly",
+      "mevcut": 91,
+      "secilen": 91,
+      "egitim": 64,
+      "test": 27,
+      "egitim_yuzde": 70.32967032967034,
+      "test_yuzde": 29.67032967032967
+    }
+  ],
+  "egitim": [
+    {
+      "yol": "airplanes/image_0624.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0120.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0274.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0116.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0012.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0021.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0391.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0030.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0072.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0024.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0220.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0177.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0175.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0090.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0004.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0411.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0239.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0575.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0079.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0066.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0655.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0246.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0204.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0003.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0522.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0271.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0187.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0598.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0024.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0025.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0237.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0723.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0004.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0074.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0050.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0085.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0101.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0700.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0371.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0020.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0050.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0559.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0026.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0060.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0006.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0770.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0068.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0043.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0028.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0004.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0306.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0205.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0136.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0345.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0088.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0433.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0052.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0109.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0091.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0678.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0333.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0736.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0795.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0076.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0011.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0078.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0029.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0082.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0109.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0168.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0200.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0217.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0106.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0231.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0001.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0219.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0026.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0063.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0787.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0090.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0167.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0110.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0513.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0069.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0065.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0388.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0188.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0004.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0643.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0105.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0104.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0083.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0016.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0066.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0073.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0128.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0055.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0049.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0019.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0050.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0624.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0074.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0021.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0044.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0501.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0368.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0699.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0037.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0247.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0057.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0664.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0001.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0763.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0797.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0072.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0074.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0077.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0157.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0045.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0081.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0512.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0009.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0097.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0611.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0052.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0062.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0228.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0049.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0197.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0697.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0065.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0227.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0277.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0234.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0544.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0056.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0042.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0022.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0059.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0364.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0099.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0122.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0634.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0760.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0604.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0023.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0460.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0038.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0571.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0079.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0055.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0693.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0075.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0218.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0070.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0156.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0034.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0765.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0073.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0349.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0111.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0093.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0038.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0547.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0465.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0644.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0033.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0039.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0164.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0113.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0022.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0119.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0025.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0080.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0026.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0395.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0179.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0474.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0119.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0282.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0183.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0191.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0086.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0001.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0058.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0617.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0016.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0655.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0060.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0007.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0083.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0471.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0036.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0162.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0057.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0235.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0066.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0037.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0091.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0026.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0166.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0078.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0297.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0614.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0702.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0020.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0115.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0380.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0142.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0096.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0194.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0081.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0028.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0028.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0353.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0067.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0164.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0051.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0332.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0068.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0315.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0371.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0052.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0202.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0095.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0022.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0087.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0550.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0719.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0082.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0225.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0657.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0112.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0030.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0033.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0160.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0176.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0113.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0133.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0274.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0120.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0027.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0045.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0058.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0092.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0258.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0148.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0034.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0470.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0195.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0051.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0043.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0106.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0666.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0035.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0008.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0550.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0032.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0033.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0122.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0077.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0014.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0007.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0755.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0061.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0047.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0641.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0374.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0057.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0053.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0383.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0142.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0020.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0105.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0759.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0049.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0272.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0025.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0115.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0137.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0275.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0035.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0016.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0389.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0104.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0739.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0788.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0433.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0204.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0506.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0081.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0018.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0324.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0518.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0114.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0125.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0104.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0285.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0553.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0063.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0047.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0753.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0064.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0059.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0121.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0183.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0084.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0060.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0567.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0212.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0167.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0062.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0029.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0172.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0036.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0034.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0041.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0012.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0009.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0005.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0118.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0143.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0054.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0080.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0132.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0141.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0147.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0169.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0042.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0103.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0592.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0125.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0013.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0047.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0349.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0123.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0049.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0301.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0067.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0082.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0301.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0117.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0229.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0446.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    }
+  ],
+  "test": [
+    {
+      "yol": "watch/image_0064.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0043.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0002.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0076.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0128.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0542.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0031.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0089.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0013.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0011.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0754.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0124.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0023.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0151.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0098.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0096.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0014.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0406.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0040.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0439.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0226.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0480.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0014.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0055.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0071.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0068.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0100.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0017.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0072.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0091.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0005.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0109.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0006.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0085.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0085.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0651.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0087.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0253.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0756.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0041.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0027.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0019.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0599.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0032.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0786.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0053.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0068.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0087.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0390.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0687.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0225.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0113.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0056.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0061.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0114.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0465.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0090.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0111.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0063.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0552.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0018.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0166.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0007.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0198.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0094.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0115.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0157.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0722.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0127.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0094.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0031.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0780.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0215.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0619.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0108.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0409.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0672.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0075.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0020.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0126.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0751.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0270.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0162.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0100.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0171.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0222.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0017.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0520.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0209.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0033.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0115.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0566.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0372.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0070.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "bonsai/image_0116.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0605.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0031.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0139.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0182.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0080.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "airplanes/image_0656.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0054.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0659.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0715.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0791.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "bonsai/image_0009.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "butterfly/image_0040.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0197.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0221.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "Motorbikes/image_0733.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0323.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0170.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "watch/image_0033.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0724.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0192.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0785.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0015.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "butterfly/image_0046.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0059.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "bonsai/image_0008.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "bonsai/image_0028.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "watch/image_0006.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "airplanes/image_0430.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0031.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0138.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0235.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0047.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0734.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "airplanes/image_0224.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "butterfly/image_0010.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0058.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "airplanes/image_0766.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0215.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "Motorbikes/image_0575.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "bonsai/image_0088.jpg",
+      "etiket": 3,
+      "sinif": "bonsai"
+    },
+    {
+      "yol": "Motorbikes/image_0581.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "watch/image_0002.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0072.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "airplanes/image_0251.jpg",
+      "etiket": 0,
+      "sinif": "airplanes"
+    },
+    {
+      "yol": "watch/image_0017.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0019.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "watch/image_0221.jpg",
+      "etiket": 2,
+      "sinif": "watch"
+    },
+    {
+      "yol": "butterfly/image_0089.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    },
+    {
+      "yol": "Motorbikes/image_0795.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0147.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "Motorbikes/image_0143.jpg",
+      "etiket": 1,
+      "sinif": "Motorbikes"
+    },
+    {
+      "yol": "butterfly/image_0048.jpg",
+      "etiket": 4,
+      "sinif": "butterfly"
+    }
+  ]
+}

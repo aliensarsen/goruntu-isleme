@@ -155,14 +155,28 @@
 
 ---
 
+## 📂 Hafta 12: Caltech-101 Nesne Sınıflandırma (KNN, SVM, RTrees, Ablation ve Hata Analizi)
+
+| Ödev Kodu | Konu | Çıktılar / Rapor | Bağlantı |
+| :---: | :--- | :--- | :---: |
+| **12.1** | **Caltech-101 Veri Hazırlama ve Katmanlı %70/%30 Ayrım**<br>• 5 sınıf (`airplanes`, `Motorbikes`, `watch`, `bonsai`, `butterfly`), sınıf başı ≤100 resim (`491` toplam)<br>• `SEED=42` ile 344 eğitim / 147 test ve sıfır veri sızıntısı (`Eğitim ∩ Test = ∅`) | `veri_ayrimi.json`<br>`sinif_ornekleri_paneli.png`<br>`egitim_test_dagilimi.png` | [📂 İncele](Hafta_12/12.1/) |
+| **12.2** | **128×128 Renk + LBP + HoG Öznitelik Matrisi (`CV_32F` / `CV_32S`)**<br>• Renk (176-B) + Uniform LBP (295-B) + sıfırdan HoG (1.764-B) = `2.235-B` blok-$L_2$ normalize vektör<br>• `X_egitim (344, 2235) float32` ve `y_egitim (344, 1) int32` (`2.40 ms/resim`) | `oznitelikler.npz`<br>`oznitelik_matrisi_paneli.png`<br>`oznitelik_matrisi_raporu.txt` | [📂 İncele](Hafta_12/12.2/) |
+| **12.3** | **Sıfırdan KNN (Hafta 11 Ölçütleri) vs `cv2.ml.KNearest` ($k=1,3,5$)**<br>• Öklid $L_2$'de $k=1$ için **%100.00** birebir uyum (`%70.75`); $k=3,5$ eşit-oy analizi<br>• Manhattan ($L_1$) ölçütüyle yüksek boyutta **`%85.71`** doğruluk (+15 puan) | `knn_karsilastirma_paneli.png`<br>`knn_sonuclari.npz`<br>`knn_raporu.txt` | [📂 İncele](Hafta_12/12.3/) |
+| **12.4** | **`cv2.ml.SVM` (`trainAuto` Linear & RBF) ve `cv2.ml.RTrees` (XML Kaydet/Yükle)**<br>• `SVM Linear` (`C=2.5`, `%90.48`), `SVM RBF` (`C=12.5, γ=0.03375`, `%89.80`), **`RTrees` (`%93.20`)**<br>• Tüm modeller XML kaydedilip diskten yeniden yüklenerek %100 tahmin özdeşliği doğrulandı | `modeller/*.xml`<br>`svm_rtrees_paneli.png`<br>`svm_rtrees_raporu.txt` | [📂 İncele](Hafta_12/12.4/) |
+| **12.5** | **Confusion Matrix'ler, Öznitelik Ablation Tablosu ve 8 Hatalı Örnek Analizi**<br>• `RTrees` ile 3 sınıfta **%100** (30/30); Ablation: Renk `%65.99`, LBP `%80.27`, **HoG `%94.56`**, Hepsi `%93.20`<br>• Yanlış sınıflandırılan 8 test görüntüsünün görsel sergilenmesi ve hata nedenleri | `tum_modeller_confusion_matrisleri.png`<br>`oznitelik_ablation_paneli.png`<br>`hatali_ornekler_analizi.png` | [📂 İncele](Hafta_12/12.5/) |
+
+---
+
 ## 🛠️ Genel Gereksinimler ve Çalıştırma
 ```bash
 pip install opencv-python numpy matplotlib
 ```
 Herhangi bir ödevi çalıştırmak için ilgili klasöre gidip `main.py` dosyasını çalıştırmanız yeterlidir:
 ```bash
-cd Hafta_11/11.1 && python3 main.py
-cd Hafta_11/11.2 && python3 main.py
-cd Hafta_11/11.3 && python3 main.py
+cd Hafta_12/12.1 && python3 main.py
+cd Hafta_12/12.2 && python3 main.py
+cd Hafta_12/12.3 && python3 main.py
+cd Hafta_12/12.4 && python3 main.py
+cd Hafta_12/12.5 && python3 main.py
 ```
 *(Tüm betikler resim parametresi verilmediğinde sentetik renkli bir görsel üretip otomatik olarak testleri tamamlar).*

@@ -1,0 +1,32 @@
+[
+  {
+    "model": "SVM (Linear, trainAuto)",
+    "dosya": "modeller/svm_linear.xml",
+    "boyut_kb": 7338.53515625,
+    "parametreler": "C=2.5",
+    "egitim_sn": 0.3667155420407653,
+    "test_ms": 36.92441695602611,
+    "dogruluk": 90.47619047619048,
+    "yukleme_dogrulama": "100% Eşleşti"
+  },
+  {
+    "model": "SVM (RBF, trainAuto)",
+    "dosya": "modeller/svm_rbf.xml",
+    "boyut_kb": 7547.0595703125,
+    "parametreler": "C=12.5, gamma=0.03375",
+    "egitim_sn": 3.4626476249541156,
+    "test_ms": 44.53695903066546,
+    "dogruluk": 89.79591836734694,
+    "yukleme_dogrulama": "100% Eşleşti"
+  },
+  {
+    "model": "RTrees (Random Forest)",
+    "dosya": "modeller/rtrees.xml",
+    "boyut_kb": 3366.8271484375,
+    "parametreler": "ağaç=250, maxDepth=12, activeVar=47",
+    "egitim_sn": 0.747464916028548,
+    "test_ms": 24.162999994587153,
+    "dogruluk": 93.19727891156462,
+    "yukleme_dogrulama": "100% Eşleşti"
+  }
+]

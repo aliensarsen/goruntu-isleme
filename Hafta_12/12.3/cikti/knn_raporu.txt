@@ -1,0 +1,22 @@
+========================================================================================
+HAFTA 12 - ÖDEV 12.3: SIFIRDAN KNN vs cv2.ml.KNearest RAPORU (k = 1, 3, 5)
+========================================================================================
+
+Eğitim Kümesi : (344, 2235) (CV_32F) | Test Kümesi: (147, 2235) (CV_32F)
+Sınıflar      : airplanes, Motorbikes, watch, bonsai, butterfly
+
+k      Kendi L2  cv2.ml L2    Uyum %   Kendi L1  Kendi Cos   Süre(K/CV ms)
+----------------------------------------------------------------------------------------
+k=1      70.75%     70.75%   100.00%     85.71%     70.75%   49.4 /   6.6
+k=3      65.31%     63.27%    91.84%     83.67%     65.31%   49.6 /   5.2
+k=5      70.75%     70.07%    95.92%     80.27%     70.75%   48.6 /   5.4
+
+DEĞERLENDİRME:
+  1. Sıfırdan yazılan Öklid-KNN ile cv2.ml.KNearest hemen hemen birebir aynı
+     tahminleri üretmektedir (çok nadir eşit-oy kırılma farkı dışında özdeş).
+  2. Her öznitelik bloğu L2 normalize edildiğinden, ||u-v||^2 = 2*(3 - u.v)
+     ilişkisi gereği Öklid (L2) ile Kosinüs mesafesi matematiksel olarak özdeş
+     sıralama vermektedir.
+  3. Manhattan (L1) mesafesi yüksek boyutlu histogram/HoG bileşenlerinde aykırı
+     değerlere karşı daha dirençli olduğundan bazı k değerlerinde ek kazanç sağlar.
+========================================================================================
